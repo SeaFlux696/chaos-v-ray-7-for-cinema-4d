@@ -74,3 +74,4 @@ License and cloud connection settings live in the V-Ray toolbar's License dialog
 Chaos V-Ray is a trademark of Chaos Software. Cinema 4D is a trademark of Maxon. This page describes Chaos V Ray 7 For Cinema 4D for Windows. Version numbers, dates, and build details are examples for reference and may not match every release distributed by Chaos or its resellers.
 
 <!-- m:56ce99a676 -->
+
